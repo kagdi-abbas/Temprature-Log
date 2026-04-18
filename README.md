@@ -1,7 +1,7 @@
 # Temprature Log | IoT
 Basic temprature monitoring system for Servers at Rackbank Indore
 
-## Bsckend
+## Backend
 PHP code with Mysql database, providing a simple visual dashboard.
 Data is fetched from arduino board having a temprature sensor. 
 A basic API access is provided to get filtered historic data.
